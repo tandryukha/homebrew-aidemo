@@ -2,8 +2,8 @@ class Aidemo < Formula
   desc "Render narrated, captioned product-demo videos from a storyboard.json"
   homepage "https://github.com/tandryukha/aidemo"
   # Scoped-package tarball URL: .../@scope/name/-/<name>-<version>.tgz
-  url "https://registry.npmjs.org/@tandryukha/aidemo/-/aidemo-0.20.6.tgz"
-  sha256 "caabb924397504d88c58fc53ad5269d551cd3facb8e6ad74b9b9d2c2121b0e65" # 0.20.6
+  url "https://registry.npmjs.org/@tandryukha/aidemo/-/aidemo-0.20.7.tgz"
+  sha256 "7f56cef746418ceb1cdd1caab7569b7233b105f733570f9ddacd002f94d315a5" # 0.20.7
   license "MIT"
 
   depends_on "ffmpeg"
